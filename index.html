@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yeabsira Eskinder | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Yeabsira Eskinder - Computer Science Student, Full Stack Developer, and Problem Solver" />
+  <meta name="keywords" content="Yeabsira Eskinder, Full Stack Developer, Portfolio, Web Developer, Computer Science" />
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="antialiased text-body">
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="sticky-top custom-navbar border-bottom shadow-sm">
+    <nav class="navbar navbar-expand-md py-3">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand text-primary font-heading fw-bold fs-4" href="#">
+          <span class="text-body-emphasis">Yeabsira</span><span class="text-primary">.dev</span>
+        </a>
+        
+        <div class="d-flex align-items-center order-md-last gap-2 gap-md-3">
+          <!-- Dark Mode Toggle Button -->
+          <button id="theme-toggle" class="btn btn-light border rounded-circle shadow-sm theme-btn" style="width: 40px; height: 40px;" type="button" aria-label="Toggle theme">
+            <i id="theme-icon" class="fas fa-moon text-secondary"></i>
+          </button>
+          
+          <!-- Mobile menu button -->
+          <button class="navbar-toggler border-0 px-1 text-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fas fa-bars fs-4"></i>
+          </button>
+        </div>
+        
+        <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+          <ul class="navbar-nav mb-2 mb-md-0 fw-medium gap-md-2">
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link nav-link-custom" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-section py-5 py-md-6 d-flex align-items-center min-vh-100 position-relative">
+      <div class="container">
+        <div class="row align-items-center flex-column-reverse flex-md-row text-center text-md-start g-5">
+          <div class="col-md-7 col-lg-6 hero-content">
+            <span class="hero-badge badge rounded-pill px-3 py-2 mb-3 bg-primary-subtle text-primary border border-primary-subtle">Hello, I'm</span>
+            <h1 class="hero-title fw-bold font-heading display-4 display-lg-3 mb-3 text-body-emphasis">
+              Yeabsira <span class="text-primary">Eskinder</span>
+            </h1>
+            <h2 class="hero-subtitle h4 fw-semibold text-secondary mb-4">Full Stack Developer</h2>
+            <p class="hero-description text-body-secondary fs-5 mb-5">
+              I build exceptional digital experiences with modern technologies. Passionate about creating scalable, user-friendly applications that solve real business problems.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center justify-content-md-start gap-3 mb-4">
+              <a href="#projects" class="btn btn-primary btn-custom px-4 py-2 fw-medium rounded-pill shadow-sm">View Projects</a>
+              <a href="#contact" class="btn btn-outline-primary btn-custom-outline px-4 py-2 fw-medium rounded-pill">Get in Touch</a>
+            </div>
+            <div class="availability-badge d-inline-flex align-items-center gap-2 px-4 py-2 rounded-pill shadow-sm fw-medium mt-2 bg-body-tertiary border">
+              <span class="status-dot rounded-circle bg-success" style="width: 10px; height: 10px;"></span>
+              <span class="text-body-emphasis small">Available for Work</span>
+            </div>
+          </div>
+          <div class="col-md-5 col-lg-6 text-center">
+            <div class="hero-image-wrapper mx-auto position-relative">
+              <div class="hero-image-circle d-flex align-items-center justify-content-center overflow-hidden mx-auto shadow-lg bg-body-tertiary rounded-circle border">
+                <img src="assets/kiya.jpg" alt="Yeabsira Eskinder" class="img-fluid profile-image object-fit-cover w-100 h-100 p-2 rounded-circle" />  
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="about-section py-5 py-md-6 bg-body-tertiary">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-tag fw-bold text-primary tracking-wider text-uppercase small">About Me</span>
+      
+        </div>
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <p class="text-body-secondary fs-5 mb-4 lh-lg">
+              I'm a passionate Full Stack Developer with expertise in building modern web applications. With a strong foundation in both frontend and backend technologies, I create seamless digital experiences that solve real-world problems.
+            </p>
+            <p class="text-body-secondary fs-5 mb-5 lh-lg">
+              My journey in software development started with a curiosity about how things work, and has evolved into a career focused on crafting efficient, scalable solutions. I enjoy tackling complex challenges and continuously learning new technologies.
+            </p>
+            <div class="row g-3 stats-grid">
+              <div class="col-4">
+                <div class="stat-card text-center p-3 p-md-4 rounded-4 shadow-sm h-100 bg-body border">
+                  <div class="stat-number fs-2 fw-bold text-primary font-heading mb-1">2+</div>
+                  <div class="stat-label text-body-secondary small fw-medium">Years Experience</div>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="stat-card text-center p-3 p-md-4 rounded-4 shadow-sm h-100 bg-body border">
+                  <div class="stat-number fs-2 fw-bold text-primary font-heading mb-1">4+</div>
+                  <div class="stat-label text-body-secondary small fw-medium">Projects Completed</div>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="stat-card text-center p-3 p-md-4 rounded-4 shadow-sm h-100 bg-body border">
+                  <div class="stat-number fs-2 fw-bold text-primary font-heading mb-1">8+</div>
+                  <div class="stat-label text-body-secondary small fw-medium">Technologies</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="d-flex flex-column gap-4">
+              <div class="value-card d-flex gap-3 p-4 rounded-4 shadow-sm bg-body align-items-center border-start border-4 border-primary">
+                <div class="value-icon-wrapper rounded-circle bg-primary-subtle d-flex align-items-center justify-content-center text-primary fs-3 p-3" style="width: 60px; height: 60px;">
+                  <i class="fas fa-code"></i>
+                </div>
+                <div>
+                  <h3 class="h5 fw-bold text-body-emphasis mb-1">Clean Code</h3>
+                  <p class="text-body-secondary mb-0 small">Writing maintainable, scalable code</p>
+                </div>
+              </div>
+              <div class="value-card d-flex gap-3 p-4 rounded-4 shadow-sm bg-body align-items-center border-start border-4 border-primary">
+                <div class="value-icon-wrapper rounded-circle bg-primary-subtle d-flex align-items-center justify-content-center text-primary fs-3 p-3" style="width: 60px; height: 60px;">
+                  <i class="fas fa-puzzle-piece"></i>
+                </div>
+                <div>
+                  <h3 class="h5 fw-bold text-body-emphasis mb-1">Problem Solver</h3>
+                  <p class="text-body-secondary mb-0 small">Tackling complex challenges efficiently</p>
+                </div>
+              </div>
+              <div class="value-card d-flex gap-3 p-4 rounded-4 shadow-sm bg-body align-items-center border-start border-4 border-primary">
+                <div class="value-icon-wrapper rounded-circle bg-primary-subtle d-flex align-items-center justify-content-center text-primary fs-3 p-3" style="width: 60px; height: 60px;">
+                  <i class="fas fa-users"></i>
+                </div>
+                <div>
+                  <h3 class="h5 fw-bold text-body-emphasis mb-1">Team Player</h3>
+                  <p class="text-body-secondary mb-0 small">Collaborative development & communication</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="projects-section py-5 py-md-6">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-tag fw-bold text-primary tracking-wider text-uppercase small">My Work</span>
+          <h2 class="font-heading fw-bold display-6 mt-2 text-body-emphasis">Featured Projects</h2>
+        </div>
+        <div class="row g-4">
+          <!-- Project 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100 border shadow-sm rounded-4 overflow-hidden bg-body cursor-pointer">
+              <div class="project-image project-image-1 bg-gradient d-flex align-items-center justify-content-center text-white text-center py-5">
+                <img src="assets/HMS.jpg" alt="Hospital Management System" class="img-fluid project-icon" style="max-width: 80px;" />
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="badge bg-body-secondary text-body-emphasis rounded-pill">WEB APP</span>
+                  <span class="badge bg-body-secondary text-body-emphasis rounded-pill">JAVA</span>
+                </div>
+                <h3 class="h5 fw-bold text-body-emphasis mb-2 project-title">Hospital Management System</h3>
+                <p class="card-text text-body-secondary small mb-4 flex-grow-1 project-description">A comprehensive system for managing hospital operations, including patient records, appointments, and staff management.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4 project-techs">
+                  <span class="badge border text-body-secondary">Java</span>
+                  <span class="badge border text-body-secondary">MySQL</span>
+                </div>
+                <div class="d-flex gap-3 pt-3 border-top mt-auto project-links-wrapper">
+                  <a href="https://github.com/wegen-jr/java-project.git" class="text-decoration-none fw-medium text-body project-link d-flex align-items-center gap-1"><i class="fab fa-github"></i> Code</a>
+    
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Project 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100 border shadow-sm rounded-4 overflow-hidden bg-body cursor-pointer">
+              <div class="project-image project-image-2 bg-gradient d-flex align-items-center justify-content-center text-white text-center py-5">
+                <img src="assets/Hotel.jpg" alt="Hotel Management System" class="img-fluid project-icon" style="max-width: 80px;" />
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="badge bg-body-secondary text-body-emphasis rounded-pill">WEB APP</span>
+                </div>
+                <h3 class="h5 fw-bold text-body-emphasis mb-2 project-title">Hotel Management System</h3>
+                <p class="card-text text-body-secondary small mb-4 flex-grow-1 project-description">A comprehensive system for managing hotel operations, including room reservations, guest profiles, and staff management.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4 project-techs">
+                  <span class="badge border text-body-secondary">React js</span>
+                  <span class="badge border text-body-secondary">Supabase</span>
+                  <span class="badge border text-body-secondary">Tailwind CSS</span>
+                </div>
+                <div class="d-flex gap-3 pt-3 border-top mt-auto project-links-wrapper">
+                  <a href="https://github.com/yab147/hotel-management-system.git" class="text-decoration-none fw-medium text-body project-link d-flex align-items-center gap-1"><i class="fab fa-github"></i> Code</a>
+                  <a href="https://hotel-management-system-eosin-six.vercel.app/profile" class="text-decoration-none fw-medium text-body project-link d-flex align-items-center gap-1"><i class="fas fa-external-link-alt"></i> Live</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Project 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100 border shadow-sm rounded-4 overflow-hidden bg-body cursor-pointer">
+              <div class="project-image project-image-3 bg-gradient d-flex align-items-center justify-content-center text-white text-center py-5">
+                <img src="assets/Restaurant.jpg" alt="Restaurant Management System" class="img-fluid project-icon" style="max-width: 80px;" />
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="badge bg-body-secondary text-body-emphasis rounded-pill">ERP</span>
+                </div>
+                <h3 class="h5 fw-bold text-body-emphasis mb-2 project-title">Restaurant Management System</h3>
+                <p class="card-text text-body-secondary small mb-4 flex-grow-1 project-description">A comprehensive system for managing restaurant operations, including order processing, inventory management, and staff scheduling.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4 project-techs">
+                  <span class="badge border text-body-secondary">Node.js</span>
+                  <span class="badge border text-body-secondary">React js</span>  
+                  <span class="badge border text-body-secondary">Express</span>
+                  <span class="badge border text-body-secondary">Mysql</span>
+                </div>
+                <div class="d-flex gap-3 pt-3 border-top mt-auto project-links-wrapper">
+                  <a href="https://github.com/yab147/Restaurant-Management-system.git" class="text-decoration-none fw-medium text-body project-link d-flex align-items-center gap-1"><i class="fab fa-github"></i> Code</a>
+                  <a href="" class="text-decoration-none fw-medium text-body project-link d-flex align-items-center gap-1"><i class="fas fa-external-link-alt"></i> Demo</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="skills-section py-5 py-md-6 bg-body-tertiary">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-tag fw-bold text-primary tracking-wider text-uppercase small">Expertise</span>
+          <h2 class="font-heading fw-bold display-6 mt-2 text-body-emphasis">Skills & Technologies</h2>
+        </div>
+        
+        <div class="row g-4 mb-5">
+          <!-- Frontend -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card skill-category border shadow-sm rounded-4 p-4 h-100 bg-body">
+              <h3 class="h5 fw-bold text-body-emphasis mb-4 d-flex align-items-center gap-2">
+                <div class="bg-primary-subtle text-primary p-2 rounded-3 me-2 d-inline-flex">
+                  <i class="fas fa-laptop-code"></i>
+                </div>
+                Frontend
+              </h3>
+              <div class="d-flex flex-column gap-3">
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                    <span>React</span><span>90%</span>
+                  </div>
+                  <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                    <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="90" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                    <span>JavaScript</span><span>85%</span>
+                  </div>
+                  <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                    <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="85" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                    <span>HTML/CSS</span><span>95%</span>
+                  </div>
+                  <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                    <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="95" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Backend -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card skill-category border shadow-sm rounded-4 p-4 h-100 bg-body">
+              <h3 class="h5 fw-bold text-body-emphasis mb-4 d-flex align-items-center gap-2">
+                <div class="bg-primary-subtle text-primary p-2 rounded-3 me-2 d-inline-flex">
+                  <i class="fas fa-server"></i>
+                </div>
+                Backend
+              </h3>
+              <div class="d-flex flex-column gap-3">
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                    <span>Node.js</span><span>85%</span>
+                  </div>
+                  <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                    <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="85" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                    <span>Express</span><span>70%</span>
+                  </div>
+                  <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                    <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="70" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                    <span>Python</span><span>75%</span>
+                  </div>
+                  <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                    <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="75" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                    <span>Java</span><span>80%</span>
+                  </div>
+                  <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                    <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="80" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Database -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card skill-category border shadow-sm rounded-4 p-4 h-100 bg-body">
+              <h3 class="h5 fw-bold text-body-emphasis mb-4 d-flex align-items-center gap-2">
+                <div class="bg-primary-subtle text-primary p-2 rounded-3 me-2 d-inline-flex">
+                  <i class="fas fa-database"></i>
+                </div>
+                Database
+              </h3>
+              <div class="d-flex flex-column gap-3">
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                    <span>MongoDB</span><span>85%</span>
+                  </div>
+                  <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                    <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="85" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                    <span>PostgreSQL</span><span>80%</span>
+                  </div>
+                  <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                    <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="80" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                    <span>MySQL</span><span>75%</span>
+                  </div>
+                  <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                    <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="75" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Tools & Others -->
+        <div class="card border shadow-sm rounded-4 p-4 p-md-5 mx-auto bg-body tools-section" style="max-width: 900px;">
+          <h3 class="h5 fw-bold text-center text-body-emphasis mb-4 d-flex justify-content-center align-items-center gap-2">
+            <i class="fas fa-tools text-primary"></i> Tools & Others
+          </h3>
+          <div class="row g-4 justify-content-center">
+            <div class="col-sm-6 col-md-4">
+              <div class="skill-item">
+                <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                  <span>Git</span><span>90%</span>
+                </div>
+                <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                  <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="90" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-md-4">
+              <div class="skill-item">
+                <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                  <span>VS Code</span><span>80%</span>
+                </div>
+                <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                  <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="80" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-md-4">
+              <div class="skill-item">
+                <div class="d-flex justify-content-between small fw-medium text-body-secondary mb-1">
+                  <span>Linux</span><span>75%</span>
+                </div>
+                <div class="progress rounded-pill bg-secondary-subtle" style="height: 8px;">
+                  <div class="progress-bar bg-primary progress-fill rounded-pill" role="progressbar" data-width="75" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="contact-section py-5 py-md-6">
+      <div class="container">
+        <div class="text-center mb-5 mx-auto" style="max-width: 600px;">
+          <span class="section-tag fw-bold text-primary tracking-wider text-uppercase small">Contact Me</span>
+          <h2 class="font-heading fw-bold display-6 mt-2 text-body-emphasis">Let's Work Together</h2>
+          <p class="text-body-secondary mt-3">I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out!</p>
+        </div>
+        
+        <div class="row g-5 justify-content-center">
+          <!-- Contact Info -->
+          <div class="col-lg-4">
+            <div class="d-flex flex-column gap-3 h-100">
+              <div class="contact-card d-flex align-items-center gap-3 p-4 rounded-4 bg-body border shadow-sm h-100 border-start border-4 border-primary-custom" style="border-left-width: 4px !important; border-left-color: var(--bs-primary) !important;">
+                <div class="contact-icon rounded-circle bg-primary-subtle text-primary d-flex align-items-center justify-content-center fs-4 flex-shrink-0" style="width: 50px; height: 50px;">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <h4 class="h6 fw-bold mb-1 text-body-emphasis">Email</h4>
+                  <p class="mb-0 text-body-secondary small text-break contact-value">yeabsiraeskinder859@gmail.com</p>
+                </div>
+              </div>
+              <div class="contact-card d-flex align-items-center gap-3 p-4 rounded-4 bg-body border shadow-sm h-100 border-start border-4 border-primary-custom" style="border-left-width: 4px !important; border-left-color: var(--bs-primary) !important;">
+                <div class="contact-icon rounded-circle bg-primary-subtle text-primary d-flex align-items-center justify-content-center fs-4 flex-shrink-0" style="width: 50px; height: 50px;">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div>
+                  <h4 class="h6 fw-bold mb-1 text-body-emphasis">Phone</h4>
+                  <p class="mb-0 text-body-secondary small">+251 969 631 190</p>
+                </div>
+              </div>
+              <div class="contact-card d-flex align-items-center gap-3 p-4 rounded-4 bg-body border shadow-sm h-100 border-start border-4 border-primary-custom" style="border-left-width: 4px !important; border-left-color: var(--bs-primary) !important;">
+                <div class="contact-icon rounded-circle bg-primary-subtle text-primary d-flex align-items-center justify-content-center fs-4 flex-shrink-0" style="width: 50px; height: 50px;">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <h4 class="h6 fw-bold mb-1 text-body-emphasis">Location</h4>
+                  <p class="mb-0 text-body-secondary small">Dire Dawa, Ethiopia</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Contact Form -->
+          <div class="col-lg-8">
+            <form id="contactForm" class="contact-form p-4 p-md-5 rounded-4 shadow-sm bg-body border h-100">
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label fw-medium small text-body-emphasis">Your Name</label>
+                  <input type="text" id="name" class="form-control form-control-lg bg-body-tertiary border focus-ring" placeholder="" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label fw-medium small text-body-emphasis">Your Email</label>
+                  <input type="email" id="email" class="form-control form-control-lg bg-body-tertiary border focus-ring" placeholder="" required>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="subject" class="form-label fw-medium small text-body-emphasis">Subject</label>
+                <input type="text" id="subject" class="form-control form-control-lg bg-body-tertiary border focus-ring" placeholder="Project Inquiry">
+              </div>
+              <div class="mb-4">
+                <label for="message" class="form-label fw-medium small text-body-emphasis">Message</label>
+                <textarea id="message" rows="5" class="form-control form-control-lg bg-body-tertiary border focus-ring" placeholder="Tell me about your project..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-custom btn-lg w-100 fw-medium rounded-pill shadow-sm py-3 mt-2 d-flex align-items-center justify-content-center gap-2 transition-all">
+                Send Message <i class="fas fa-paper-plane"></i>
+              </button>
+              <div id="formStatus" class="form-status text-center mt-3 small fw-medium d-none p-3 rounded-3"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer py-5 bg-dark text-white text-center">
+    <div class="container">
+      <h3 class="font-heading fw-bold h4 mb-3">Yeabsira<span class="text-primary">.dev</span></h3>
+      <p class="text-white-50 small mb-4">© 2026 Yeabsira Eskinder — Full Stack Developer. All rights reserved.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="https://github.com/yab147" class="btn btn-outline-light btn-sm rounded-circle social-link d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/yeabsira-eskinder-0b5b5b21b/" class="btn btn-outline-light btn-sm rounded-circle social-link d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://t.me/Kiya_1429" class="btn btn-outline-light btn-sm rounded-circle social-link d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fab fa-telegram-plane"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow-lg rounded-4 overflow-hidden bg-body">
+        <div class="modal-header border-0 pb-0">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 p-md-5 pt-0" id="modal-content">
+          <!-- Content injected via JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JavaScript -->
+  <script src="Js/main.js"></script>
+</body>
+</html>
